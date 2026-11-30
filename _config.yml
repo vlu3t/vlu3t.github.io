@@ -41,19 +41,13 @@ author:
   links:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/YOUR_ACTUAL_USERNAME"
-    - label: "itch.io"
-      icon: "fas fa-fw fa-gamepad"
-      url: "https://YOUR_ACTUAL_USERNAME.itch.io"
+      url: "https://github.com/vlu3t"
 
 footer:
   links:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/YOUR_ACTUAL_USERNAME"
-    - label: "itch.io"
-      icon: "fas fa-fw fa-gamepad"
-      url: "https://YOUR_ACTUAL_USERNAME.itch.io"
+      url: "https://github.com/vlu3t"
 
 defaults:
   # _posts
