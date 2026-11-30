@@ -2,15 +2,11 @@
 title: "Data-Driven Visual Novel System in Godot"
 excerpt: "A resource-based story system with linear chapter unlocks, scriptable dialogue commands, in-editor scene preview, and first-watch rewards that can't be farmed."
 header:
-  teaser: /assets/images/visual-novel-teaser.svg
+  teaser: /assets/images/visual%20novel%20ss.png
 gallery:
-  # PLACEHOLDERS: swap both paths for your screenshots, e.g. /assets/images/visual-novel-1.png
-  - url: /assets/images/screenshot-placeholder.svg
-    image_path: /assets/images/screenshot-placeholder.svg
-    alt: "Screenshot coming soon"
-  - url: /assets/images/screenshot-placeholder.svg
-    image_path: /assets/images/screenshot-placeholder.svg
-    alt: "Screenshot coming soon"
+  - url: /assets/images/visual%20novel%20ss.png
+    image_path: /assets/images/visual%20novel%20ss.png
+    alt: "Visual novel chapter in play"
 sidebar:
   - title: "Engine"
     text: "Godot 4.x"
@@ -38,13 +34,11 @@ StoryData        title, type (Main / Side), ordered chapters
 The `ChapterPlayer` scene reads those resources at runtime and stages the scene: background, character sprites, and a dialogue box running the chapter's script.
 
 
-<!-- VIDEO: save your clip as /assets/videos/visual-novel.mp4 and it plays here automatically.
-     Until then the placeholder image is shown. -->
-<video src="{{ '/assets/videos/visual-novel.mp4' | relative_url }}" poster="{{ '/assets/images/video-placeholder.svg' | relative_url }}" autoplay loop muted playsinline controls style="width:100%;"></video>
+<video src="{{ '/assets/images/visual%20novel%20vid.mp4' | relative_url }}" poster="{{ '/assets/images/visual%20novel%20ss.png' | relative_url }}" autoplay loop muted playsinline controls style="width:100%;"></video>
 
 ## Screenshots
 
-{% include gallery caption="Screenshots coming soon" %}
+{% include gallery %}
 
 ---
 

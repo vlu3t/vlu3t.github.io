@@ -2,15 +2,11 @@
 title: "Offline Progress & Time-Budgeted Catch-Up"
 excerpt: "One code path for live play and offline time: simulations advance against a trusted clock with a per-frame time budget, so hours of missed progress never freeze the game."
 header:
-  teaser: /assets/images/offline-progress-teaser.svg
+  teaser: /assets/images/offline%20gains%20ss.png
 gallery:
-  # PLACEHOLDERS: swap both paths for your screenshots, e.g. /assets/images/offline-progress-1.png
-  - url: /assets/images/screenshot-placeholder.svg
-    image_path: /assets/images/screenshot-placeholder.svg
-    alt: "Screenshot coming soon"
-  - url: /assets/images/screenshot-placeholder.svg
-    image_path: /assets/images/screenshot-placeholder.svg
-    alt: "Screenshot coming soon"
+  - url: /assets/images/offline%20gains%20ss.png
+    image_path: /assets/images/offline%20gains%20ss.png
+    alt: "Offline gains popup"
 sidebar:
   - title: "Engine"
     text: "Godot 4.x"
@@ -33,13 +29,9 @@ This system comes from a space-themed idle game, where a big part of the game ha
 The goal was for the player to come back and see exactly what would have happened if they had left the game open, without a loading freeze and without a way to cheat by changing the system clock.
 
 
-<!-- VIDEO: save your clip as /assets/videos/offline-progress.mp4 and it plays here automatically.
-     Until then the placeholder image is shown. -->
-<video src="{{ '/assets/videos/offline-progress.mp4' | relative_url }}" poster="{{ '/assets/images/video-placeholder.svg' | relative_url }}" autoplay loop muted playsinline controls style="width:100%;"></video>
-
 ## Screenshots
 
-{% include gallery caption="Screenshots coming soon" %}
+{% include gallery %}
 
 ---
 

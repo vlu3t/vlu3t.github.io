@@ -2,15 +2,11 @@
 title: "Loot Containers with Transparent Odds"
 excerpt: "A data-driven reward system with weighted slot rolls, scaling currency rewards, and an in-game odds table calculated by the same code that rolls the loot."
 header:
-  teaser: /assets/images/loot-containers-teaser.svg
+  teaser: /assets/images/container%20ss.png
 gallery:
-  # PLACEHOLDERS: swap both paths for your screenshots, e.g. /assets/images/loot-containers-1.png
-  - url: /assets/images/screenshot-placeholder.svg
-    image_path: /assets/images/screenshot-placeholder.svg
-    alt: "Screenshot coming soon"
-  - url: /assets/images/screenshot-placeholder.svg
-    image_path: /assets/images/screenshot-placeholder.svg
-    alt: "Screenshot coming soon"
+  - url: /assets/images/container%20ss.png
+    image_path: /assets/images/container%20ss.png
+    alt: "Container drop chances and opening"
 sidebar:
   - title: "Engine"
     text: "Godot 4.x"
@@ -38,13 +34,11 @@ The categories are Nullium, credits, XP, dust, data chips (by rarity), soldiers 
 All the numbers live in `ContainerData` resources, so designers can tune the balance in a spreadsheet and copy the weights in without touching any code.
 
 
-<!-- VIDEO: save your clip as /assets/videos/loot-containers.mp4 and it plays here automatically.
-     Until then the placeholder image is shown. -->
-<video src="{{ '/assets/videos/loot-containers.mp4' | relative_url }}" poster="{{ '/assets/images/video-placeholder.svg' | relative_url }}" autoplay loop muted playsinline controls style="width:100%;"></video>
+<video src="{{ '/assets/images/containers_vid.mp4' | relative_url }}" poster="{{ '/assets/images/container%20ss.png' | relative_url }}" autoplay loop muted playsinline controls style="width:100%;"></video>
 
 ## Screenshots
 
-{% include gallery caption="Screenshots coming soon" %}
+{% include gallery %}
 
 ---
 
