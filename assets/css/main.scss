@@ -1,0 +1,110 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+/* ---------- Project cards on the home page ---------- */
+$card-accent: #f21368;
+
+.archive {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.archive > .page__title {
+  grid-column: 1 / -1;
+  margin: 0 0 .25rem;
+}
+
+.archive .grid__item {
+  width: auto !important;
+  float: none !important;
+  margin: 0 !important;
+  clear: none !important;
+  padding: 0 !important;
+}
+
+.archive .archive__item {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #1d1b24;
+  border: 1px solid rgba(255, 255, 255, .08);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    border-color: $card-accent;
+    box-shadow: 0 10px 28px rgba(242, 19, 104, .18);
+  }
+}
+
+.archive .archive__item-teaser {
+  aspect-ratio: 16 / 9;
+  max-height: none;
+  margin: 0;
+  border-radius: 0;
+  overflow: hidden;
+  background: #0f0e13;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    image-rendering: pixelated;
+    transition: transform .3s ease;
+  }
+}
+
+.archive .archive__item:hover .archive__item-teaser img {
+  transform: scale(1.04);
+}
+
+.archive .archive__item-title {
+  font-size: 1.05rem;
+  line-height: 1.3;
+  margin: 1rem 1.1rem .5rem;
+
+  a {
+    color: #fff;
+    text-decoration: none;
+
+    /* makes the whole card clickable */
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+    }
+  }
+}
+
+.archive .archive__item:hover .archive__item-title a {
+  color: $card-accent;
+}
+
+.archive .archive__item-excerpt {
+  font-size: .85rem;
+  line-height: 1.55;
+  color: #b7b2c2;
+  margin: 0 1.1rem 1.2rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Pixel-art screenshots and videos stay crisp on project pages */
+.page__content img,
+.page__content video {
+  image-rendering: pixelated;
+  border-radius: 8px;
+}
