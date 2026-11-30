@@ -2,7 +2,7 @@
 title: "Data-Driven Inventory & Equipment System in Godot"
 excerpt: "A modular inventory system featuring drag-and-drop equipment management, paging, and a type-safe architecture."
 header:
-  teaser: /assets/images/inventory-teaser.png
+  teaser: /assets/images/inv.png
 sidebar:
   - title: "Engine"
     text: "Godot 4.x"

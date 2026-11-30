@@ -2,7 +2,7 @@
 title: "Procedural Dungeon Generation in Godot"
 excerpt: "A graph-based dungeon generator with weighted encounter design, built in GDScript for a top-down action game."
 header:
-  teaser: /assets/images/procgen-teaser.png
+  teaser: /assets/images/procgen2.png
   video:
     id: YOUR_YOUTUBE_VIDEO_ID
     provider: youtube
@@ -17,10 +17,10 @@ sidebar:
     text: "Graph generation, spatial placement, encounter design"
 gallery:
   - url: assets/images/procgen2.png
-    image_path: /assets/images/procgen-1.png
+    image_path: /assets/images/procgen2.png
     alt: "Generated dungeon layout green tileset"
   - url: assets/images/procgenss.png
-    image_path: /assets/images/procgen-2.png
+    image_path: /assets/images/procgenss.png
     alt: "Generated dungeon layout purple tileset"
 date: 2026-07-14
 ---
